@@ -3,5 +3,4 @@
 
 ## Спецификация
 [Спецификация](https://github.com/user-attachments/files/20346463/default.1.docx)
-икация
 
