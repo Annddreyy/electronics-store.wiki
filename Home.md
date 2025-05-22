@@ -251,9 +251,10 @@
 
 ## Диаграмма вариантов использования
 
-![диаграмма вариантов использования)](https://github.com/user-attachments/assets/257996a1-b98f-4e94-988d-b14ca8c4173e)
+![диаграмма вариантов использования](https://github.com/user-attachments/assets/4dd1df57-44a9-40d9-b090-b8a32d11b5f1)
 
 ## Диаграмма классов
 
+![диаграмма классов](https://github.com/user-attachments/assets/5c543a5b-36f1-414b-9bab-b21a9d9ebfe9)
 
 
