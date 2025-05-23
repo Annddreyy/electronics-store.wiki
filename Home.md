@@ -257,4 +257,7 @@
 
 ![диаграмма классов](https://github.com/user-attachments/assets/5c543a5b-36f1-414b-9bab-b21a9d9ebfe9)
 
+## Диаграмма компонентов
+
+![диаграмма компонентов drawio](https://github.com/user-attachments/assets/f6382364-5a93-4787-8719-b6f7a58ee176)
 
