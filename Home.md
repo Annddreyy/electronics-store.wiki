@@ -259,5 +259,10 @@
 
 ## Диаграмма компонентов
 
-![диаграмма компонентов drawio](https://github.com/user-attachments/assets/f6382364-5a93-4787-8719-b6f7a58ee176)
+![диаграмма компонентов](https://github.com/user-attachments/assets/f6382364-5a93-4787-8719-b6f7a58ee176)
+
+## Диаграмма последовательности
+
+![диаграмма последовательности](https://github.com/user-attachments/assets/c7df179a-a286-433a-a2c2-9bb0b6b3a4da)
+
 
