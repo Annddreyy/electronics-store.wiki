@@ -227,33 +227,65 @@
 
 **3.8.1** Пользовательские интерфейсы
 
-> Окно регистрации и авторизации
+> Окно авторизации
+
+![image](https://github.com/user-attachments/assets/abfb75ef-6e76-444f-9f10-518fcdeff019)
+
+> Окно регистрации
+
+![image](https://github.com/user-attachments/assets/da542005-e872-41db-b111-9c45252719e3)
 
 > Главная страница
 
-> Станица списка акций
+![image](https://github.com/user-attachments/assets/00cf3077-f4ff-4eee-a0fd-74fea2f3acfc)
+
+> Страница списка акций
+
+![image](https://github.com/user-attachments/assets/b9c3fda0-8512-4473-be11-0342f62b97a6)
 
 > Страница отдельной акции
 
+![image](https://github.com/user-attachments/assets/f333e560-5120-4f5a-9402-4efbc5246872)
+
 > Страница новостей
+
+![image](https://github.com/user-attachments/assets/e38c3275-b8cb-4fe9-9a57-f907d404315c)
 
 > Страница отдельной новости
 
+![image](https://github.com/user-attachments/assets/e54076b3-36bf-4b11-8a25-a153f9da87bf)
+
 > Страница вакансий
+
+![image](https://github.com/user-attachments/assets/e41632cf-03fc-4f5a-8c0f-473c31e6f207)
 
 > Страницы опта
 
+![image](https://github.com/user-attachments/assets/59677be5-fd8e-42a2-9e4f-a4d0adbda74f)
+
 > Страница дропшиппинга
+
+![image](https://github.com/user-attachments/assets/b0b1bb12-78c9-4dee-a46d-32d190ce72bb)
 
 > Страница личного профиля
 
+![image](https://github.com/user-attachments/assets/c4c82d52-3cb8-4f1b-b329-26808ec94c62)
+
 > Страница избранных товаров
+
+![image](https://github.com/user-attachments/assets/ba23496d-82ff-4d97-958b-40a96ca14f66)
 
 > Страница просмотренных товаров
 
+![image](https://github.com/user-attachments/assets/031d6ba7-a2d4-41cb-b4ec-b67a2a23ebbc)
+
 > Страница сравнения товаров
 
+![image](https://github.com/user-attachments/assets/b59c7522-8fb5-41c4-8645-8d8435234bdc)
+
 > Страница каталога товаров
+
+![image](https://github.com/user-attachments/assets/3bf8f531-26c2-43fc-b632-0321911eedf2)
 
 **3.8.2** Аппаратные интерфейсы
 
